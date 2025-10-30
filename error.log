@@ -1,0 +1,323 @@
+[28-Oct-2025 01:15:00 Europe/Berlin] Customer not found: ID = 4
+[28-Oct-2025 01:15:00 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Customer account not found in C:\xampp\htdocs\db\customer\transfer.php:20
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\db\customer\transfer.php on line 20
+[28-Oct-2025 01:15:05 Europe/Berlin] Customer not found: ID = 4
+[28-Oct-2025 01:15:05 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Customer account not found in C:\xampp\htdocs\db\customer\transfer.php:20
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\db\customer\transfer.php on line 20
+[28-Oct-2025 01:17:08 Europe/Berlin] Customer not found: ID = 4
+[28-Oct-2025 01:17:08 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Customer account not found in C:\xampp\htdocs\db\customer\transfer.php:20
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\db\customer\transfer.php on line 20
+[28-Oct-2025 01:17:10 Europe/Berlin] Customer not found: ID = 4
+[28-Oct-2025 01:17:10 Europe/Berlin] PHP Fatal error:  Uncaught Exception: Customer account not found in C:\xampp\htdocs\db\customer\transfer.php:20
+Stack trace:
+#0 {main}
+  thrown in C:\xampp\htdocs\db\customer\transfer.php on line 20
+[28-Oct-2025 01:20:56 Europe/Berlin] Customer not found in transfer.php: ID = 4
+[28-Oct-2025 01:21:37 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:21:38 Europe/Berlin] Admin login failed - Invalid password for username: admin
+[28-Oct-2025 01:21:38 Europe/Berlin] Admin login error: Invalid username or password
+[28-Oct-2025 01:24:56 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 01:25:47 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 01:25:47 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 01:25:51 Europe/Berlin] Account Details for User 2: Current Balance=1000.00, Savings Balance=10000.00
+[28-Oct-2025 01:26:01 Europe/Berlin] Transfer Error Details:
+[28-Oct-2025 01:26:01 Europe/Berlin] User ID: 2
+[28-Oct-2025 01:26:01 Europe/Berlin] From Account: savings
+[28-Oct-2025 01:26:01 Europe/Berlin] To Account: current
+[28-Oct-2025 01:26:01 Europe/Berlin] Amount: 1000
+[28-Oct-2025 01:26:01 Europe/Berlin] Error Message: SQLSTATE[23000]: Integrity constraint violation: 1062 Duplicate entry 'TRF20251028012601326' for key 'reference_number'
+[28-Oct-2025 01:26:01 Europe/Berlin] Stack Trace: #0 C:\xampp\htdocs\db\customer\process_transfer.php(105): PDOStatement->execute(Array)
+#1 {main}
+[28-Oct-2025 01:26:02 Europe/Berlin] Account Details for User 2: Current Balance=1000.00, Savings Balance=10000.00
+[28-Oct-2025 01:28:37 Europe/Berlin] Account Details for User 2: Current Balance=1000.00, Savings Balance=10000.00
+[28-Oct-2025 01:28:47 Europe/Berlin] Account Details for User 2: Current Balance=2000.00, Savings Balance=9000.00
+[28-Oct-2025 01:29:55 Europe/Berlin] Account Details for User 2: Current Balance=2000.00, Savings Balance=9000.00
+[28-Oct-2025 01:36:19 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 01:36:19 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 01:36:22 Europe/Berlin] Account Details for User 3: Current Balance=1000.00, Savings Balance=10000.00
+[28-Oct-2025 01:37:26 Europe/Berlin] Account Details for User 3: Current Balance=1000.00, Savings Balance=9000.00
+[28-Oct-2025 01:37:45 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 01:37:45 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 01:42:25 Europe/Berlin] Statements fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'order clause'
+[28-Oct-2025 01:42:37 Europe/Berlin] Statements fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'order clause'
+[28-Oct-2025 01:42:51 Europe/Berlin] Statements fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'order clause'
+[28-Oct-2025 01:43:05 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:43:05 Europe/Berlin] Admin login failed - Invalid password for username: admin
+[28-Oct-2025 01:43:05 Europe/Berlin] Admin login error: Invalid username or password
+[28-Oct-2025 01:43:15 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:43:15 Europe/Berlin] Admin login failed - Invalid password for username: admin
+[28-Oct-2025 01:43:15 Europe/Berlin] Admin login error: Invalid username or password
+[28-Oct-2025 01:43:51 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 01:43:51 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 01:43:51 Europe/Berlin] Statements fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'order clause'
+[28-Oct-2025 01:44:05 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:44:05 Europe/Berlin] Admin login failed - Invalid password for username: admin
+[28-Oct-2025 01:44:05 Europe/Berlin] Admin login error: Invalid username or password
+[28-Oct-2025 01:46:07 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:46:07 Europe/Berlin] Admin login failed - Invalid password for username: admin
+[28-Oct-2025 01:46:07 Europe/Berlin] Admin login error: Invalid username or password
+[28-Oct-2025 01:46:19 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:46:19 Europe/Berlin] Admin login failed - Invalid password for username: admin
+[28-Oct-2025 01:46:19 Europe/Berlin] Admin login error: Invalid username or password
+[28-Oct-2025 01:46:51 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 01:46:51 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 01:46:51 Europe/Berlin] Statements fetch error: SQLSTATE[42S22]: Column not found: 1054 Unknown column 'created_at' in 'order clause'
+[28-Oct-2025 01:47:06 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:47:06 Europe/Berlin] Admin login failed - Invalid password for username: admin
+[28-Oct-2025 01:47:06 Europe/Berlin] Admin login error: Invalid username or password
+[28-Oct-2025 01:49:30 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:49:30 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 01:49:43 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 01:49:43 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 01:49:53 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:49:53 Europe/Berlin] Admin login failed - Invalid password for username: admin
+[28-Oct-2025 01:49:53 Europe/Berlin] Admin login error: Invalid username or password
+[28-Oct-2025 01:49:59 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 01:49:59 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 01:52:30 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 01:52:31 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 07:10:19 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 07:10:19 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 07:11:03 Europe/Berlin] Account Details for User 3: Current Balance=1000.00, Savings Balance=9000.00
+[28-Oct-2025 07:11:29 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 07:11:29 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 07:13:38 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 07:13:38 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 07:18:14 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 07:18:14 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 07:18:18 Europe/Berlin] Account Details for User 2: Current Balance=3000.00, Savings Balance=9000.00
+[28-Oct-2025 07:26:49 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 07:26:49 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 07:27:08 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 07:27:08 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 07:32:19 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 07:32:19 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 07:32:51 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 07:32:51 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 07:43:59 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 07:43:59 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 07:53:49 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 07:53:49 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 07:54:13 Europe/Berlin] Account Details for User 3: Current Balance=1000.00, Savings Balance=9000.00
+[28-Oct-2025 07:54:34 Europe/Berlin] Download request - Session: {"user_id":3,"user_type":"customer","email":"madhu@gmail.com","fullname":"madhu"}
+[28-Oct-2025 07:54:34 Europe/Berlin] GET params: {"id":"4"}
+[28-Oct-2025 07:54:34 Europe/Berlin] Processing download - Statement ID: 4, Customer ID: 3
+[28-Oct-2025 07:54:34 Europe/Berlin] Statement query result: {"id":4,"customer_id":3,"account_type":"current","start_date":"2025-10-28","end_date":"2025-10-28","generated_date":"2025-10-28 12:02:33","status":"ready","download_url":"\/db\/download_statement.php?id=4"}
+[28-Oct-2025 07:54:34 Europe/Berlin] Attempting to read file: C:\xampp\htdocs\db/private_storage/statement_4.csv
+[28-Oct-2025 07:54:34 Europe/Berlin] File exists check: YES
+[28-Oct-2025 07:54:34 Europe/Berlin] Directory listing of private_storage:
+[28-Oct-2025 07:54:34 Europe/Berlin]   - statement_1.csv
+[28-Oct-2025 07:54:34 Europe/Berlin]   - statement_2.csv
+[28-Oct-2025 07:54:34 Europe/Berlin]   - statement_3.csv
+[28-Oct-2025 07:54:34 Europe/Berlin]   - statement_4.csv
+[28-Oct-2025 07:54:34 Europe/Berlin]   - statement_5.csv
+[28-Oct-2025 07:54:34 Europe/Berlin] File found and authorized. Preparing to send...
+[28-Oct-2025 07:54:34 Europe/Berlin] Setting headers for download...
+[28-Oct-2025 07:54:34 Europe/Berlin] Reading file contents...
+[28-Oct-2025 07:54:34 Europe/Berlin] File size: 123 bytes
+[28-Oct-2025 07:54:34 Europe/Berlin] Sending file to browser...
+[28-Oct-2025 07:54:34 Europe/Berlin] File sent successfully!
+[28-Oct-2025 08:06:48 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 08:06:49 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 08:08:07 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 08:08:07 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 08:08:20 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 08:08:21 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 09:27:57 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 09:27:57 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 09:28:19 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 09:28:19 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 09:30:57 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 09:30:57 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 09:31:02 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'digital_banking.checklist_categories' doesn't exist in C:\xampp\htdocs\db\customer\checklists.php:9
+Stack trace:
+#0 C:\xampp\htdocs\db\customer\checklists.php(9): PDO->query('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\db\customer\checklists.php on line 9
+[28-Oct-2025 09:31:09 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'digital_banking.checklist_categories' doesn't exist in C:\xampp\htdocs\db\customer\checklists.php:9
+Stack trace:
+#0 C:\xampp\htdocs\db\customer\checklists.php(9): PDO->query('SELECT id, name...')
+#1 {main}
+  thrown in C:\xampp\htdocs\db\customer\checklists.php on line 9
+[28-Oct-2025 09:31:23 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 09:31:24 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 09:31:27 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'digital_banking.checklist_categories' doesn't exist in C:\xampp\htdocs\db\admin\checklists.php:33
+Stack trace:
+#0 C:\xampp\htdocs\db\admin\checklists.php(33): PDO->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\db\admin\checklists.php on line 33
+[28-Oct-2025 09:46:08 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'digital_banking.checklist_categories' doesn't exist in C:\xampp\htdocs\db\admin\checklists.php:33
+Stack trace:
+#0 C:\xampp\htdocs\db\admin\checklists.php(33): PDO->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\db\admin\checklists.php on line 33
+[28-Oct-2025 09:51:53 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'digital_banking.checklist_categories' doesn't exist in C:\xampp\htdocs\db\admin\checklists.php:33
+Stack trace:
+#0 C:\xampp\htdocs\db\admin\checklists.php(33): PDO->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\db\admin\checklists.php on line 33
+[28-Oct-2025 09:51:59 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'digital_banking.checklist_categories' doesn't exist in C:\xampp\htdocs\db\admin\checklists.php:33
+Stack trace:
+#0 C:\xampp\htdocs\db\admin\checklists.php(33): PDO->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\db\admin\checklists.php on line 33
+[28-Oct-2025 09:56:02 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 09:56:02 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[28-Oct-2025 10:00:06 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 10:00:07 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 10:00:55 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 10:00:55 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 10:05:00 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 10:05:00 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 10:31:39 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 10:31:39 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 10:34:41 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 10:34:41 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 10:34:57 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 10:34:57 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 10:36:46 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 10:36:46 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 10:53:02 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 10:53:03 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 11:03:15 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 11:03:15 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 11:03:51 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 11:03:51 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 11:26:09 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 11:26:09 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 11:26:12 Europe/Berlin] Account Details for User 2: Current Balance=3000.00, Savings Balance=9000.00
+[28-Oct-2025 11:26:25 Europe/Berlin] Account Details for User 2: Current Balance=3100.00, Savings Balance=8900.00
+[28-Oct-2025 11:26:53 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 11:26:54 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 11:38:10 Europe/Berlin] PHP Warning:  Undefined array key "reference" in C:\xampp\htdocs\db\admin\dashboard.php on line 169
+[28-Oct-2025 11:38:10 Europe/Berlin] PHP Warning:  Undefined array key "reference" in C:\xampp\htdocs\db\admin\dashboard.php on line 169
+[28-Oct-2025 11:38:10 Europe/Berlin] PHP Warning:  Undefined array key "reference" in C:\xampp\htdocs\db\admin\dashboard.php on line 169
+[28-Oct-2025 11:38:10 Europe/Berlin] PHP Warning:  Undefined array key "reference" in C:\xampp\htdocs\db\admin\dashboard.php on line 169
+[28-Oct-2025 11:38:10 Europe/Berlin] PHP Warning:  Undefined array key "reference" in C:\xampp\htdocs\db\admin\dashboard.php on line 169
+[28-Oct-2025 11:38:10 Europe/Berlin] PHP Warning:  Undefined array key "reference" in C:\xampp\htdocs\db\admin\dashboard.php on line 169
+[28-Oct-2025 11:38:10 Europe/Berlin] PHP Warning:  Undefined array key "reference" in C:\xampp\htdocs\db\admin\dashboard.php on line 169
+[28-Oct-2025 11:38:10 Europe/Berlin] PHP Warning:  Undefined array key "reference" in C:\xampp\htdocs\db\admin\dashboard.php on line 169
+[28-Oct-2025 11:52:32 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 11:52:33 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 11:53:08 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 11:53:08 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 11:53:22 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 11:53:22 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 11:53:43 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 11:53:43 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 12:14:29 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_7.csv
+[28-Oct-2025 12:14:29 Europe/Berlin] File exists: YES
+[28-Oct-2025 12:14:29 Europe/Berlin] Is readable: YES
+[28-Oct-2025 12:14:34 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_7.csv
+[28-Oct-2025 12:14:34 Europe/Berlin] File exists: YES
+[28-Oct-2025 12:14:34 Europe/Berlin] Is readable: YES
+[28-Oct-2025 12:17:40 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_7.html
+[28-Oct-2025 12:17:40 Europe/Berlin] File exists: NO
+[28-Oct-2025 12:17:40 Europe/Berlin] Is readable: NO
+[28-Oct-2025 14:34:24 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 14:34:24 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 14:34:33 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_7.html
+[28-Oct-2025 14:34:33 Europe/Berlin] File exists: NO
+[28-Oct-2025 14:34:33 Europe/Berlin] Is readable: NO
+[28-Oct-2025 14:36:36 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_7.html
+[28-Oct-2025 14:36:36 Europe/Berlin] File exists: NO
+[28-Oct-2025 14:36:36 Europe/Berlin] Is readable: NO
+[28-Oct-2025 14:36:38 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_7.html
+[28-Oct-2025 14:36:38 Europe/Berlin] File exists: NO
+[28-Oct-2025 14:36:38 Europe/Berlin] Is readable: NO
+[28-Oct-2025 14:38:20 Europe/Berlin] PHP Warning:  Undefined variable $accountType in C:\xampp\htdocs\db\customer\statement_template.php on line 91
+[28-Oct-2025 14:38:20 Europe/Berlin] PHP Warning:  Undefined variable $startDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:38:20 Europe/Berlin] PHP Warning:  Undefined variable $endDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:39:15 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_7.html
+[28-Oct-2025 14:39:15 Europe/Berlin] File exists: YES
+[28-Oct-2025 14:39:15 Europe/Berlin] Is readable: YES
+[28-Oct-2025 14:39:19 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_5.html
+[28-Oct-2025 14:39:19 Europe/Berlin] File exists: NO
+[28-Oct-2025 14:39:19 Europe/Berlin] Is readable: NO
+[28-Oct-2025 14:40:13 Europe/Berlin] PHP Warning:  Undefined variable $accountType in C:\xampp\htdocs\db\customer\statement_template.php on line 91
+[28-Oct-2025 14:40:13 Europe/Berlin] PHP Warning:  Undefined variable $startDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:40:13 Europe/Berlin] PHP Warning:  Undefined variable $endDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:10 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_5.html
+[28-Oct-2025 14:41:10 Europe/Berlin] File exists: YES
+[28-Oct-2025 14:41:10 Europe/Berlin] Is readable: YES
+[28-Oct-2025 14:41:27 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_5.html
+[28-Oct-2025 14:41:27 Europe/Berlin] File exists: YES
+[28-Oct-2025 14:41:27 Europe/Berlin] Is readable: YES
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $accountType in C:\xampp\htdocs\db\customer\statement_template.php on line 91
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $startDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $endDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $accountType in C:\xampp\htdocs\db\customer\statement_template.php on line 91
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $startDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $endDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $accountType in C:\xampp\htdocs\db\customer\statement_template.php on line 91
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $startDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $endDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $accountType in C:\xampp\htdocs\db\customer\statement_template.php on line 91
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $startDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $endDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $accountType in C:\xampp\htdocs\db\customer\statement_template.php on line 91
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $startDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $endDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $accountType in C:\xampp\htdocs\db\customer\statement_template.php on line 91
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $startDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $endDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $accountType in C:\xampp\htdocs\db\customer\statement_template.php on line 91
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $startDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:41:49 Europe/Berlin] PHP Warning:  Undefined variable $endDate in C:\xampp\htdocs\db\customer\statement_template.php on line 95
+[28-Oct-2025 14:42:15 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_3.html
+[28-Oct-2025 14:42:15 Europe/Berlin] File exists: YES
+[28-Oct-2025 14:42:15 Europe/Berlin] Is readable: YES
+[28-Oct-2025 14:42:20 Europe/Berlin] Attempting to access: C:\xampp\htdocs\db/private_storage/statement_2.html
+[28-Oct-2025 14:42:20 Europe/Berlin] File exists: YES
+[28-Oct-2025 14:42:20 Europe/Berlin] Is readable: YES
+[28-Oct-2025 14:49:28 Europe/Berlin] Admin login attempt - Username: admin
+[28-Oct-2025 14:49:29 Europe/Berlin] Admin login successful - Username: admin
+[28-Oct-2025 14:54:37 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 14:54:37 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[28-Oct-2025 14:55:35 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[28-Oct-2025 14:55:35 Europe/Berlin] Login success: customer id=2, email=abirami@gmail.com
+[29-Oct-2025 04:28:01 Europe/Berlin] Login attempt: user_type=customer, ip=::1
+[29-Oct-2025 04:28:02 Europe/Berlin] Login success: customer id=3, email=madhu@gmail.com
+[29-Oct-2025 04:28:07 Europe/Berlin] Account Details for User 3: Current Balance=1000.00, Savings Balance=9000.00
+[29-Oct-2025 04:28:39 Europe/Berlin] Account Details for User 3: Current Balance=900.00, Savings Balance=9100.00
+[29-Oct-2025 04:29:01 Europe/Berlin] Download request - Session: {"user_id":3,"user_type":"customer","email":"madhu@gmail.com","fullname":"madhu"}
+[29-Oct-2025 04:29:01 Europe/Berlin] GET params: {"id":"6"}
+[29-Oct-2025 04:29:01 Europe/Berlin] Processing download - Statement ID: 6, Customer ID: 3
+[29-Oct-2025 04:29:01 Europe/Berlin] Statement query result: {"id":6,"customer_id":3,"account_type":"savings","start_date":"2025-10-28","end_date":"2025-10-28","generated_date":"2025-10-28 12:38:10","status":"ready","download_url":"..\/generate_statement.php?id=6"}
+[29-Oct-2025 04:29:01 Europe/Berlin] Attempting to read file: C:\xampp\htdocs\db/private_storage/statement_6.html
+[29-Oct-2025 04:29:01 Europe/Berlin] File exists check: YES
+[29-Oct-2025 04:29:01 Europe/Berlin] Directory listing of private_storage:
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_1.csv
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_1.html
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_2.csv
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_2.html
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_3.csv
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_3.html
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_4.csv
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_4.html
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_5.csv
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_5.html
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_6.csv
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_6.html
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_7.csv
+[29-Oct-2025 04:29:01 Europe/Berlin]   - statement_7.html
+[29-Oct-2025 04:29:01 Europe/Berlin] File found and authorized. Preparing to send...
+[29-Oct-2025 04:29:01 Europe/Berlin] Setting headers for download...
+[29-Oct-2025 04:29:01 Europe/Berlin] Reading file contents...
+[29-Oct-2025 04:29:01 Europe/Berlin] File size: 3695 bytes
+[29-Oct-2025 04:29:01 Europe/Berlin] Sending file to browser...
+[29-Oct-2025 04:29:01 Europe/Berlin] File sent successfully!
+[29-Oct-2025 04:29:23 Europe/Berlin] PHP Fatal error:  Uncaught PDOException: SQLSTATE[HY000]: General error: 2006 MySQL server has gone away in C:\xampp\htdocs\db\customer\checklists.php:12
+Stack trace:
+#0 C:\xampp\htdocs\db\customer\checklists.php(12): PDO->query('SELECT * FROM c...')
+#1 {main}
+  thrown in C:\xampp\htdocs\db\customer\checklists.php on line 12
+[29-Oct-2025 04:29:32 Europe/Berlin] Database Connection Error: SQLSTATE[HY000] [2002] No connection could be made because the target machine actively refused it
+[29-Oct-2025 04:30:40 Europe/Berlin] Admin login attempt - Username: admin
+[29-Oct-2025 04:30:41 Europe/Berlin] Admin login successful - Username: admin
